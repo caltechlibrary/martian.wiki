@@ -1,1 +1,3 @@
-Welcome to the martian wiki!
+This wiki contains some notes about Martian.
+
+* [Installation tips]()

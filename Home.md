@@ -1,3 +1,3 @@
 This wiki contains some notes about Martian.
 
-* [Installation tips]()
+* [Installation tips](https://github.com/caltechlibrary/martian/wiki/Installation-tips)

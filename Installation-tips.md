@@ -38,6 +38,26 @@ ERROR: Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-i
 
 it means your system does not have `libcurl-devel` installed.  I use `sudo yum install libcurl-devel` to install it.
 
+### Missing GTK3 at installation time
+
+During installation, if you get an error while pip is installing wxPython and the error message contains the following,
+
+```csh
+    checking for GTK+ - version >= 3.0.0... no
+    *** Could not run GTK+ test program, checking why...
+    *** The test program failed to compile or link. See the file config.log for the
+    *** exact error that occured. This usually means GTK+ is incorrectly installed.
+    configure: error:
+    The development files for GTK+ were not found. For GTK+ 2, please
+    ensure that pkg-config is in the path and that gtk+-2.0.pc is
+    installed. For GTK+ 1.2 please check that gtk-config is in the path,
+    and that the version is 1.2.3 or above. Also check that the
+    libraries returned by 'pkg-config gtk+-2.0 --libs' or 'gtk-config
+    --libs' are in the LD_LIBRARY_PATH or equivalent.
+```
+
+it means the GTK3 libraries are not installed.  I installed them using `yum install gtk3-devel`.
+
 ### Runtime error from `pycurl`
 
 After installing Martian, upon attempting to run `bin/martian`, I got the following error:

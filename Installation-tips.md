@@ -80,5 +80,4 @@ After some false starts, eventually the solution was the following (here using C
 pip3 uninstall pycurl
 setenv PYCURL_SSL_LIBRARY nss
 pip3 install pycurl --global-option="--with-nss"
-pip3 install pycurl
 ```
